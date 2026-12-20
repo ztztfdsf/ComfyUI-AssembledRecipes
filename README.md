@@ -238,3 +238,9 @@ git clone https://github.com/ztztfdsf/ComfyUI-AssembledRecipes
    `set_weight(scale="recalculate")`，168 组 `weight_scale` 自动重算）。
    实测成品与实时链路**逐像素完全相同**，代价是 +5G 磁盘、改强度要重烤。
    所以：**需要固化就用 ModelSave，不需要就实时打补丁**——两者都不需要一个 5G 的配方缓存层。
+
+## License
+
+MIT + NO CLAUDE License（MITNC-1.0）。完整条款见 [LICENSE](LICENSE)。
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
